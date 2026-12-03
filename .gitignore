@@ -1,0 +1,28 @@
+# Exclude all source code, build artifacts, and agent metadata
+*.go
+*.js
+*.ts
+*.py
+go.mod
+go.sum
+bin/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+flux_bin
+.env
+*.log
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Keep documentation & license only
+!README.md
+!LICENSE
+!.gitignore
+!docs/
+!docs/**
