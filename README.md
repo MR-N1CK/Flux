@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="FLUX reverse proxy and session security research cover" width="100%"></p>
+
+**Media guide:** No real interface recording is published yet. The cover is an editorial project graphic; the architecture diagram below explains the proposed workflow. A future demo should show an authorized local test application, a proxied request, the observed cookie/header finding, and the resulting report.
+
 # ⚡ FLUX — HTTP/HTTPS Reverse Proxy & Web Session Security Analyzer
 
 [![Language](https://img.shields.io/badge/Language-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
